@@ -1,0 +1,101 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Inter:Regular';
+  src: url('https://static.figma.com/font/Inter_1') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter:Medium';
+  src: url('https://static.figma.com/font/Inter_1') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter:Semi Bold';
+  src: url('https://static.figma.com/font/Inter_1') format('woff2');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter:Bold';
+  src: url('https://static.figma.com/font/Inter_1') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@theme {
+  --color-brand: #0475fc;
+  --color-muted: #667085;
+  --color-ink: #3c4852;
+}
+
+@utility font-medium-face {
+  font-family: 'Inter:Medium', Arial, sans-serif;
+  font-weight: 500;
+}
+
+@utility font-semi {
+  font-family: 'Inter:Semi Bold', Arial, sans-serif;
+  font-weight: 600;
+}
+
+@utility font-bold-face {
+  font-family: 'Inter:Bold', Arial, sans-serif;
+  font-weight: 700;
+}
+
+@utility bg-hero {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 1920 441' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'%3E%3Crect width='100%25' height='100%25' fill='url(%23g)'/%3E%3Cdefs%3E%3CradialGradient id='g' gradientUnits='userSpaceOnUse' r='10' cx='0' cy='0' gradientTransform='matrix(118.55 20.478 -6.2993 31.17 581 175.2)'%3E%3Cstop stop-color='%232086ff'/%3E%3Cstop offset='.5' stop-color='%231060d2'/%3E%3Cstop offset='.75' stop-color='%23084dbb'/%3E%3Cstop offset='1' stop-color='%230039a4'/%3E%3C/radialGradient%3E%3C/defs%3E%3C/svg%3E");
+  background-size: 100% 100%;
+  background-color: #0039a4;
+}
+
+@utility bg-fee {
+  background: radial-gradient(ellipse at 90% 86%, white, #e2f4ff);
+}
+
+@utility bg-admissions {
+  background: radial-gradient(ellipse at 15% 25%, #0475fc, #035dc9 50%, #024696);
+}
+
+@utility bg-footer {
+  background: radial-gradient(ellipse at 15% 25%, #0475fc, #035dc9 50%, #024696);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter:Regular', Arial, sans-serif;
+    letter-spacing: -0.1504px;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
